@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Adonai Mackenzy Technology Pte. Ltd.</title>
+<meta name="claude:search" content="Company website for Adonai Mackenzy Technology Pte. Ltd., a Singapore technology consulting and engineering firm. Four sections: Home, About, Services and Contact with an enquiry form. Covers retail and supply chain systems, cloud modernization, practical AI and managed services. Light and dark themes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Public+Sans:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#f3f5f2;--surface:#fff;--ink:#14222b;--muted:#4d5f69;--line:#cfd8d4;
+  --steel:#2f5d73;--amber:#f2b705;--on-amber:#14222b;--hero:#14222b;--hero-ink:#f3f5f2;
+  --head:"Archivo","Arial Narrow",Arial,sans-serif;--body:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0f1a21;--surface:#16252e;--ink:#e9eeec;--muted:#9fb1ba;--line:#2a3d48;--steel:#7fb2c9;--hero:#0a1217;--hero-ink:#e9eeec;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f1a21;--surface:#16252e;--ink:#e9eeec;--muted:#9fb1ba;--line:#2a3d48;--steel:#7fb2c9;--hero:#0a1217;--hero-ink:#e9eeec;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body)}
+h1,h2,h3{font-family:var(--head);line-height:1.1;margin:0 0 .6em;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:800}
+h2{font-size:clamp(1.7rem,3.4vw,2.5rem);font-weight:800}
+h3{font-size:1.25rem;font-weight:700}
+p{margin:0 0 1em;max-width:68ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+header.site{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px}
+.brand{font:800 1.05rem/1 var(--head);text-decoration:none;display:flex;align-items:center;gap:.6rem}
+.brand i{width:22px;height:22px;background:var(--amber);display:inline-block;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 60%,40% 60%,40% 40%,0 40%)}
+nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+nav a{display:block;padding:.55rem .9rem;text-decoration:none;font-weight:600;font-size:.97rem;border-bottom:3px solid transparent}
+nav a[aria-current="page"]{border-bottom-color:var(--amber)}
+nav a:hover{color:var(--steel)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:.5rem .8rem;font:600 .95rem var(--body);cursor:pointer}
+.btn{display:inline-block;padding:.85rem 1.4rem;font:700 1rem var(--head);text-decoration:none;border:2px solid var(--amber);background:var(--amber);color:var(--on-amber);cursor:pointer}
+.btn:hover{filter:brightness(1.06)}
+.btn.alt{background:transparent;color:inherit;border-color:currentColor}
+.view{display:none}.view.on{display:block}
+.hero{position:relative;overflow:hidden;background-color:var(--hero);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='200'%3E%3Cg fill='none' stroke='%23fff' stroke-opacity='.09' stroke-width='2'%3E%3Cpath d='M10 0v200M120 0v200M230 0v200M0 50h240M0 100h240M0 150h240'/%3E%3C/g%3E%3Cg fill='%23f2b705' fill-opacity='.14'%3E%3Crect x='24' y='22' width='34' height='26'/%3E%3Crect x='66' y='30' width='40' height='18'/%3E%3Crect x='134' y='72' width='44' height='26'/%3E%3Crect x='24' y='122' width='50' height='26'/%3E%3Crect x='140' y='128' width='30' height='20'/%3E%3Crect x='186' y='122' width='34' height='26'/%3E%3C/g%3E%3C/svg%3E");background-size:240px 200px;color:var(--hero-ink);padding:clamp(3rem,8vw,6rem) 0 clamp(5.5rem,11vw,8.5rem)}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:70px;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='70'%3E%3Cpath fill='%23fff' fill-opacity='.08' d='M0 70V34h170V20l20-10h100l20 10v14h110v36z'/%3E%3Cg fill='%23f2b705' fill-opacity='.4'%3E%3Crect x='20' y='46' width='22' height='24'/%3E%3Crect x='52' y='46' width='22' height='24'/%3E%3Crect x='84' y='46' width='22' height='24'/%3E%3Crect x='230' y='46' width='22' height='24'/%3E%3Crect x='262' y='46' width='22' height='24'/%3E%3Crect x='330' y='46' width='22' height='24'/%3E%3C/g%3E%3C/svg%3E") repeat-x left bottom}
+.hero .grid{position:relative;z-index:1}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center}
+.hero p.lead{font-size:1.2rem;opacity:.88}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.bays{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:10px;border:2px solid rgba(255,255,255,.25)}
+.bays button{aspect-ratio:1/.8;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.2);color:inherit;font:700 .85rem var(--head);cursor:pointer;transition:background .15s,color .15s}
+.bays button:hover,.bays button.hit{background:var(--amber);color:#14222b;border-color:var(--amber)}
+.bays-note{font-size:.9rem;opacity:.75;margin:.7rem 0 0;min-height:2.8em}
+section.block{padding:clamp(2.5rem,6vw,4.5rem) 0}
+.stage-head{padding:clamp(2.5rem,6vw,4rem) 0 2rem;border-bottom:1px solid var(--line);background:linear-gradient(180deg,transparent 30%,var(--bg) 100%),linear-gradient(var(--line) 1px,transparent 1px) 0 0/32px 32px,linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/32px 32px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:0;border:1px solid var(--line);background:var(--surface)}
+.cols>div{padding:1.5rem;border-right:1px solid var(--line);border-bottom:1px solid var(--line);margin:0 -1px -1px 0}
+.cols h3{margin-bottom:.4rem}
+.cols p{margin:0;color:var(--muted);font-size:1rem}
+.cols strong{color:var(--steel)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;counter-reset:s}
+.steps li{counter-increment:s;border-top:4px solid var(--amber);padding-top:.9rem}
+.steps li::before{content:"Stage " counter(s);display:block;font:600 .9rem var(--body);color:var(--muted)}
+.steps b{display:block;font:800 1.3rem var(--head)}
+.cta-band{background:repeating-linear-gradient(135deg,rgba(20,34,43,.07) 0 14px,transparent 14px 28px),var(--amber);color:var(--on-amber);padding:3rem 0}
+.cta-band .btn{background:var(--on-amber);color:#f3f5f2;border-color:var(--on-amber)}
+.cta-band h2{margin-bottom:.4rem}
+.svc{display:grid;grid-template-columns:260px 1fr;gap:2rem;padding:2.2rem 0;border-bottom:1px solid var(--line)}
+.svc dl{margin:0}.svc dt{font-weight:700;margin-top:1rem}.svc dt:first-child{margin-top:0}
+.svc dd{margin:.15rem 0 0;color:var(--muted)}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:3rem;padding:2.5rem 0 4rem}
+.details{list-style:none;padding:0;margin:0}.details li{padding:.8rem 0;border-bottom:1px solid var(--line)}
+.details span{display:block;font-size:.9rem;color:var(--muted)}
+form{background:var(--surface);border:1px solid var(--line);padding:1.6rem}
+label{display:block;font-weight:600;margin:0 0 .3rem}
+.f{margin-bottom:1.1rem}
+input,select,textarea{width:100%;padding:.7rem .8rem;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--steel);border-radius:0}
+textarea{min-height:130px;resize:vertical}
+.err{color:#b3261e;font-size:.9rem;margin:.3rem 0 0;display:none}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .err{color:#ff9a90}}
+.bad .err{display:block}.bad input{border-color:#b3261e}
+.ok{display:none;border-left:6px solid var(--amber);padding:1rem 1.2rem;background:var(--surface);margin-top:1rem}
+footer{border-top:1px solid var(--line);padding:2rem 0;color:var(--muted);font-size:.95rem}
+.ic{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ico{display:inline-grid;place-items:center;width:52px;height:52px;background:var(--amber);color:var(--on-amber);margin-bottom:.9rem}
+.ico .ic{width:28px;height:28px}
+.details li.d{display:flex;gap:1rem;align-items:flex-start}
+.details li.d .ic{color:var(--steel);margin-top:.2rem}
+@media (max-width:820px){
+  .hero .grid,.svc,.contact{grid-template-columns:1fr}
+  .menu{display:block}
+  nav ul{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem 1.25rem}
+  nav.open ul{display:flex}
+  header.site{position:sticky}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media print{header.site,.cta-band{display:none}.view{display:block!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-modern" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14-4L4 9M4 4v5h5M4 13a8 8 0 0 0 14 4l2-2M20 20v-5h-5"/></symbol>
+<symbol id="i-build" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8"/><rect x="13" y="3" width="8" height="8"/><rect x="3" y="13" width="8" height="8"/><path d="M17 13v8M13 17h8"/></symbol>
+<symbol id="i-ai" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4M10 12h4"/></symbol>
+<symbol id="i-operate" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-retail" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9M3 9v2a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0V9M5 13v8h14v-8M10 21v-5h4v5"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1-.5-8 6 6 0 0 1 11.5 1.5A3.5 3.5 0 0 1 17.5 18z"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+<symbol id="i-server" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="6"/><rect x="3" y="14" width="18" height="6"/><path d="M7 7h.01M7 17h.01"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></symbol>
+<symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-4 3-6 6.5-6s6.5 2 6.5 6M16 4.8a3.5 3.5 0 0 1 0 6.4M18 14.3c2.2.6 3.5 2.4 3.5 5.7"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M14 4v6M6 14v6"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14"/><path d="M3 7l9 7 9-7"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2C10 21 3 14 3 5a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5h10v16M14 10h6v11M8 9h2M8 13h2M8 17h2M17 14h.01M17 18h.01M2 21h20"/></symbol>
+</defs></svg>
+<header class="site"><div class="wrap bar">
+  <a class="brand" href="#home"><i aria-hidden="true"></i>Adonai Mackenzy Technology</a>
+  <button class="menu" aria-expanded="false" aria-controls="nav-list">Menu</button>
+  <nav id="nav"><ul id="nav-list">
+    <li><a href="#home">Home</a></li><li><a href="#about">About us</a></li>
+    <li><a href="#services">Services</a></li><li><a href="#contact">Contact us</a></li>
+  </ul></nav>
+</div></header>
+
+<main>
+<!-- HOME -->
+<div class="view" id="v-home">
+  <section class="hero"><div class="wrap grid">
+    <div>
+      <h1>Engineering Technology. Enabling Growth.</h1>
+      <p class="lead">Adonai Mackenzy Technology Pte. Ltd. helps organizations modernize retail and supply chain systems, build resilient cloud platforms, and apply practical AI that delivers measurable operational progress.</p>
+      <div class="cta-row"><a class="btn" href="#contact">Start a conversation</a><a class="btn alt" href="#services">Explore our services</a></div>
+    </div>
+    <div aria-label="Systems we connect">
+      <div class="bays" id="bays"></div>
+      <p class="bays-note" id="bay-note">Select a bay to see the system we connect.</p>
+    </div>
+  </div></section>
+
+  <section class="block"><div class="wrap">
+    <h2>Technology support across the full lifecycle</h2>
+    <p>We combine deep domain expertise with hands-on engineering to support businesses from first assessment to steady-state operations.</p>
+    <div class="cols">
+      <div><span class="ico"><svg class="ic"><use href="#i-modern"/></svg></span><h3>Modernize</h3><p>Upgrade legacy applications, execute cloud migrations, and re-platform core retail and logistics systems.</p></div>
+      <div><span class="ico"><svg class="ic"><use href="#i-build"/></svg></span><h3>Build</h3><p>Deliver custom digital products, enterprise integrations, and connected operational portals.</p></div>
+      <div><span class="ico"><svg class="ic"><use href="#i-ai"/></svg></span><h3>Apply AI</h3><p>Deploy practical AI workflows, intelligent automation, and decision support built for real-world operations.</p></div>
+      <div><span class="ico"><svg class="ic"><use href="#i-operate"/></svg></span><h3>Operate</h3><p>Sustain peak performance through 24x7 monitoring, incident management, and continuous optimization.</p></div>
+    </div>
+  </div></section>
+
+  <section class="block" style="padding-top:0"><div class="wrap">
+    <h2>Core practice areas</h2>
+    <div class="cols">
+      <div><span class="ico"><svg class="ic"><use href="#i-retail"/></svg></span><h3>Retail &amp; Supply Chain Technology</h3><p>Merchandising, planning, store/POS platforms, WMS, TMS, LMS, YMS, and automated warehouse connectivity.</p></div>
+      <div><span class="ico"><svg class="ic"><use href="#i-cloud"/></svg></span><h3>Digital Engineering &amp; Cloud</h3><p>Full-stack engineering, API-led integration, cloud migration, DevOps, QA automation, and data engineering.</p></div>
+      <div><span class="ico"><svg class="ic"><use href="#i-shield"/></svg></span><h3>Practical AI &amp; Cybersecurity</h3><p>AI strategy, workflow automation, agentic AI validation, and embedded application and cloud security.</p></div>
+      <div><span class="ico"><svg class="ic"><use href="#i-server"/></svg></span><h3>Managed Services</h3><p>Proactive application support, infrastructure operations, and steady-state optimization.</p></div>
+    </div>
+  </div></section>
+
+  <div class="cta-band"><div class="wrap">
+    <h2>Ready to modernize your operations?</h2>
+    <p>Let’s discuss your current systems, priorities, and the most practical next step.</p>
+    <a class="btn" href="#contact">Book a consultation</a>
+  </div></div>
+</div>
+
+<!-- ABOUT -->
+<div class="view" id="v-about">
+  <div class="stage-head"><div class="wrap">
+    <h1>About us</h1>
+    <p><strong>Who we are.</strong> Adonai Mackenzy Technology Pte. Ltd. is a practitioner-led technology consulting and engineering company headquartered in Singapore. We partner with enterprises to build, modernize, integrate, and operate mission-critical digital platforms across retail, supply chain, and broader enterprise environments.</p>
+    <p>Our focus is simple: technology should solve real operational problems, hold up in production, and scale as your business grows.</p>
+  </div></div>
+  <section class="block"><div class="wrap">
+    <h2>How we work</h2>
+    <p>A transparent, four-stage delivery approach shaped around your starting point.</p>
+    <ol class="steps">
+      <li><b>Understand</b>Assess your current workflows, systems, data, and business priorities.</li>
+      <li><b>Design</b>Shape a focused roadmap, architecture, and clear success measures.</li>
+      <li><b>Implement</b>Build, configure, integrate, and deploy solutions into live operations.</li>
+      <li><b>Support</b>Monitor performance, train teams, and continuously optimize.</li>
+    </ol>
+  </div></section>
+  <section class="block" style="padding-top:0"><div class="wrap">
+    <h2>Why partner with us</h2>
+    <div class="cols">
+      <div><span class="ico"><svg class="ic"><use href="#i-target"/></svg></span><h3>Business purpose first</h3><p>Every initiative starts with a concrete operational need and measurable outcome, not technology for its own sake.</p></div>
+      <div><span class="ico"><svg class="ic"><use href="#i-people"/></svg></span><h3>Senior practitioners close to delivery</h3><p>Experienced domain and technical specialists stay hands-on from assessment through go-live and support.</p></div>
+      <div><span class="ico"><svg class="ic"><use href="#i-lock"/></svg></span><h3>Security &amp; reliability by design</h3><p>Data protection, compliance readiness, and production stability are built in from day one.</p></div>
+      <div><span class="ico"><svg class="ic"><use href="#i-sliders"/></svg></span><h3>Flexible engagement</h3><p>Start with a focused assessment, pilot, or project, and scale teams as your requirements evolve.</p></div>
+    </div>
+  </div></section>
+  <div class="cta-band"><div class="wrap"><h2>Talk to a practitioner</h2><a class="btn" href="#contact">Contact us</a></div></div>
+</div>
+
+<!-- SERVICES -->
+<div class="view" id="v-services">
+  <div class="stage-head"><div class="wrap"><h1>Services</h1><p>Four service lines, one team that stays close to delivery.</p></div></div>
+  <div class="wrap">
+    <div class="svc"><div><span class="ico"><svg class="ic"><use href="#i-retail"/></svg></span><h2>Retail &amp; Supply Chain Technology</h2></div><dl>
+      <dt>Retail systems &amp; store operations</dt><dd>Implementation, upgrades, SaaS migrations, enhancements, and support across merchandising, planning and optimization, and POS/store technology.</dd>
+      <dt>Warehouse &amp; logistics management</dt><dd>End-to-end delivery for Warehouse Management (WMS), Transportation Management (TMS), Labor Management (LMS), and Yard Management (YMS) systems, plus Distributed Order Management, Client Billing, and Mobility Solutions.</dd>
+      <dt>Integration &amp; automation</dt><dd>Small parcel shipping connectors, EDI translation portals, global inventory visibility, and warehouse/MHE automation connectivity.</dd></dl></div>
+    <div class="svc"><div><span class="ico"><svg class="ic"><use href="#i-cloud"/></svg></span><h2>Digital Engineering &amp; Cloud</h2></div><dl>
+      <dt>Solution design &amp; engineering</dt><dd>Architecture, custom full-stack and data engineering, and platform enablement.</dd>
+      <dt>Application modernization</dt><dd>Legacy system upgrades, re-platforming, and cloud migrations.</dd>
+      <dt>DevOps &amp; integration</dt><dd>CI/CD pipelines, infrastructure automation, API development, and enterprise connectivity.</dd>
+      <dt>QA, testing &amp; automation</dt><dd>Manual and automated testing across environments to ensure go-live readiness.</dd></dl></div>
+    <div class="svc"><div><span class="ico"><svg class="ic"><use href="#i-ai"/></svg></span><h2>Practical AI, Automation &amp; Cybersecurity</h2></div><dl>
+      <dt>AI strategy &amp; deployment</dt><dd>Opportunity assessments, practical roadmaps, scalable AI/ML infrastructure, and custom model tuning.</dd>
+      <dt>Intelligent automation</dt><dd>Workflow and process automation for high-volume operational tasks, plus validation and testing for autonomous AI agents.</dd>
+      <dt>Cybersecurity services</dt><dd>Security posture assessments, secure SDLC practices, API and application security testing, cloud hardening, and ongoing monitoring and compliance alignment.</dd></dl></div>
+    <div class="svc"><div><span class="ico"><svg class="ic"><use href="#i-server"/></svg></span><h2>Managed Services &amp; Engagement Models</h2></div><dl>
+      <dt>Application &amp; infrastructure managed services</dt><dd>24x7 monitoring, incident management, root cause analysis, performance tuning, security patching, and dedicated support engineers.</dd>
+      <dt>Flexible engagement options</dt><dd>Advisory (assessments and roadmaps), Project Delivery (fixed-scope or dedicated teams), Managed Services (ongoing operations), or Staff Augmentation (specialist developers, architects, and consultants).</dd></dl></div>
+  </div>
+  <div class="cta-band"><div class="wrap"><h2>Not sure where to start?</h2><p>Begin with a focused assessment or pilot.</p><a class="btn" href="#contact">Book a consultation</a></div></div>
+</div>
+
+<!-- CONTACT -->
+<div class="view" id="v-contact">
+  <div class="stage-head"><div class="wrap"><h1>Let’s build better technology together</h1>
+    <p>Whether you are planning a supply chain or retail modernization, exploring practical AI use cases, or looking for dependable ongoing engineering support, our team is ready to help.</p></div></div>
+  <div class="wrap contact">
+    <ul class="details">
+      <li class="d"><svg class="ic"><use href="#i-building"/></svg><div><span>Company</span>Adonai Mackenzy Technology Pte. Ltd.</div></li>
+      <li class="d"><svg class="ic"><use href="#i-pin"/></svg><div><span>Location</span>Singapore office address &amp; UEN to be added</div></li>
+      <li class="d"><svg class="ic"><use href="#i-mail"/></svg><div><span>Email</span>Contact email to be added</div></li>
+      <li class="d"><svg class="ic"><use href="#i-phone"/></svg><div><span>Phone</span>Contact phone number to be added</div></li>
+    </ul>
+    <div>
+      <form id="enq" novalidate>
+        <div class="f" id="g-name"><label for="name">Full name (required)</label><input id="name" autocomplete="name"><p class="err">Enter your full name.</p></div>
+        <div class="f" id="g-email"><label for="email">Work email (required)</label><input id="email" type="email" autocomplete="email"><p class="err">Enter a valid work email, such as name@company.com.</p></div>
+        <div class="f"><label for="org">Organization (optional)</label><input id="org" autocomplete="organization"></div>
+        <div class="f"><label for="area">Area of interest</label>
+          <select id="area"><option>Retail &amp; Supply Chain Technology</option><option>Digital Engineering &amp; Cloud</option><option>AI &amp; Automation</option><option>Cybersecurity</option><option>Managed Services</option><option selected>General Enquiry</option></select></div>
+        <div class="f"><label for="msg">How can we help?</label><textarea id="msg"></textarea></div>
+        <button class="btn" type="submit">Send enquiry</button>
+        <div class="ok" id="ok" role="status" tabindex="-1"></div>
+      </form>
+    </div>
+  </div>
+</div>
+</main>
+
+<footer><div class="wrap">© <span id="yr"></span> Adonai Mackenzy Technology Pte. Ltd. Singapore. Engineering Technology. Enabling Growth.</div></footer>
+
+<script>
+(function(){
+  var views=["home","about","services","contact"];
+  var titles={home:"Adonai Mackenzy Technology Pte. Ltd.",about:"About us | Adonai Mackenzy Technology",services:"Services | Adonai Mackenzy Technology",contact:"Contact us | Adonai Mackenzy Technology"};
+  function route(){
+    var h=(location.hash||"").replace("#","");
+    if(views.indexOf(h)<0)h="home";
+    views.forEach(function(v){
+      document.getElementById("v-"+v).classList.toggle("on",v===h);
+    });
+    document.querySelectorAll("#nav a").forEach(function(a){
+      if(a.getAttribute("href")==="#"+h)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");
+    });
+    document.title=titles[h];
+    document.getElementById("nav").classList.remove("open");
+    menu.setAttribute("aria-expanded","false");
+    window.scrollTo(0,0);
+  }
+  var menu=document.querySelector(".menu");
+  menu.addEventListener("click",function(){
+    var o=document.getElementById("nav").classList.toggle("open");
+    menu.setAttribute("aria-expanded",o?"true":"false");
+  });
+  window.addEventListener("hashchange",route);
+
+  // Hero bays
+  var bays=[["WMS","Warehouse Management: receiving, putaway, picking and shipping control."],["TMS","Transportation Management: planning, carrier selection and freight execution."],["LMS","Labor Management: standards, productivity and workforce planning."],["YMS","Yard Management: dock appointments and trailer movement."],
+   ["POS","Store and POS technology: upgrades, SaaS migrations and support."],["OMS","Distributed Order Management across stores, warehouses and channels."],["EDI","EDI translation portals for trading-partner connectivity."],["MHE","Warehouse and material handling equipment automation connectivity."],
+   ["API","API-led integration across enterprise systems."],["Cloud","Cloud migration, re-platforming and DevOps."],["AI","Practical AI workflows and agentic AI validation."],["24x7","Managed services: monitoring, incident management and optimization."]];
+  var box=document.getElementById("bays"),note=document.getElementById("bay-note");
+  bays.forEach(function(b,i){
+    var el=document.createElement("button");el.type="button";el.textContent=b[0];
+    function show(){box.querySelectorAll("button").forEach(function(x){x.classList.remove("hit")});el.classList.add("hit");note.textContent=b[1];}
+    el.addEventListener("click",show);el.addEventListener("mouseenter",show);el.addEventListener("focus",show);
+    box.appendChild(el);
+  });
+
+  // Form
+  var form=document.getElementById("enq"),ok=document.getElementById("ok");
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var name=document.getElementById("name"),email=document.getElementById("email");
+    var nOk=name.value.trim().length>1,eOk=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email.value.trim());
+    document.getElementById("g-name").classList.toggle("bad",!nOk);
+    document.getElementById("g-email").classList.toggle("bad",!eOk);
+    if(!nOk){name.focus();return}
+    if(!eOk){email.focus();return}
+    ok.style.display="block";
+    ok.textContent="Thank you, "+name.value.trim()+". Your enquiry about "+document.getElementById("area").value+" has been received. We will reply to "+email.value.trim()+".";
+    ok.focus();
+    form.reset();
+  });
+  document.getElementById("yr").textContent=new Date().getFullYear();
+  route();
+})();
+</script>
+</body>
+</html>
